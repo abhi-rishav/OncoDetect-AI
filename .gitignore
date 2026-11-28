@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+.cache/
+.env
+__pycache__/
+.DS_Store
+output/*.mp4
+output/review/
+public/audio/*.wav
+public/avatar/*.mp4

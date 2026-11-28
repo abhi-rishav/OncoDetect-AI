@@ -1,0 +1,107 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "01",
+      "name": "Cinematic hook",
+      "from": 0,
+      "to": 8,
+      "lead": 0.68,
+      "lines": [
+        "What if artificial intelligence could help doctors spot signs of cancer before symptoms appear?"
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Introducing breast screening",
+      "from": 8,
+      "to": 20,
+      "lead": 0.45,
+      "lines": [
+        "Finding cancer early can expand treatment options.",
+        "We’ll look at how artificial intelligence helps specialists recognize suspicious patterns in breast cancer screening."
+      ]
+    },
+    {
+      "id": "03",
+      "name": "The biology of cancer",
+      "from": 20,
+      "to": 38,
+      "lead": 0.37,
+      "lines": [
+        "Healthy cells divide in response to signals.",
+        "Some DNA changes disrupt the controls on cell growth.",
+        "Abnormal cells can then multiply and form a tumor.",
+        "Cancer cells can also invade nearby tissue or spread elsewhere in the body."
+      ],
+      "speed": 0.87
+    },
+    {
+      "id": "04",
+      "name": "The real-life problem",
+      "from": 38,
+      "to": 50,
+      "lead": 0.36,
+      "lines": [
+        "On a mammogram, dense tissue can hide a small mass.",
+        "Radiologists read many images, so subtle patterns can be hard to spot."
+      ],
+      "speed": 0.82
+    },
+    {
+      "id": "05",
+      "name": "How AI works",
+      "from": 50,
+      "to": 73,
+      "lead": 0.42,
+      "lines": [
+        "During training, a neural network learns from images with known findings.",
+        "For a new mammogram, software prepares the pixels in a consistent format.",
+        "Learned filters detect features like edges and textures.",
+        "The model can flag a suspicious region for review.",
+        "A radiologist decides whether more tests are needed."
+      ],
+      "speed": 0.88
+    },
+    {
+      "id": "06",
+      "name": "Real scientific evidence",
+      "from": 73,
+      "to": 96,
+      "lead": 0.35,
+      "lines": [
+        "Sweden’s MASAI trial randomly assigned more than one hundred thousand participants.",
+        "Conventional screening detected five cancers per thousand.",
+        "AI-supported screening detected six point four.",
+        "The study reported twenty-nine percent higher detection and about forty-four percent fewer readings.",
+        "The trial did not establish a mortality benefit."
+      ]
+    },
+    {
+      "id": "07",
+      "name": "Limitations and ethics",
+      "from": 96,
+      "to": 110,
+      "lead": 0.36,
+      "lines": [
+        "AI can miss cancer or flag a harmless finding.",
+        "Training data that underrepresent some groups can lead to unequal performance.",
+        "Clinical validation, privacy protection and medical oversight remain essential."
+      ]
+    },
+    {
+      "id": "08",
+      "name": "Conclusion and references",
+      "from": 110,
+      "to": 120,
+      "lead": 0.2,
+      "lines": [
+        "AI can help specialists look closer.",
+        "Human expertise guides what happens next."
+      ],
+      "speed": 0.9
+    }
+  ]
+}

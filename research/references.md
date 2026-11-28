@@ -1,0 +1,9 @@
+# Scientific bibliography
+
+1. World Health Organization. *Cancer*. Fact sheet. Accessed 29 November 2026. [WHO](https://www.who.int/news-room/fact-sheets/detail/cancer)
+2. National Cancer Institute. *What Is Cancer?* Accessed 29 November 2026. [NCI](https://www.cancer.gov/about-cancer/understanding/what-is-cancer)
+3. Hernström V, Josefsson V, Sartor H, Schmidt D, Larsson A-M, Hofvind S, Andersson I, Rosso A, Hagberg O, Lång K. *Screening performance and characteristics of breast cancer detected in the Mammography Screening with Artificial Intelligence trial (MASAI).* The Lancet Digital Health. 2025;7(3):e175–e183. DOI 10.1016/S2589-7500(24)00267-X. [PMID 39904652](https://pubmed.ncbi.nlm.nih.gov/39904652/)
+4. Gommers J, Hernström V, Josefsson V, Sartor H, Schmidt D, Hjelmgren A, Larsson A-M, Hofvind S, Andersson I, Rosso A, Hagberg O, Lång K. *Interval cancer, sensitivity, and specificity comparing AI-supported mammography screening with standard double reading without AI in the MASAI study.* The Lancet. 2026;407(10527):505–514. DOI 10.1016/S0140-6736(25)02464-X. [PMID 41620232](https://pubmed.ncbi.nlm.nih.gov/41620232/) · [Authors' university publication record and abstract](https://portal.research.lu.se/en/publications/interval-cancer-sensitivity-and-specificity-comparing-ai-supporte/)
+5. National Cancer Institute. *Breast Cancer Screening (PDQ®) — Health Professional Version.* See Breast density and Harms. Accessed 29 November 2026. [NCI](https://www.cancer.gov/types/breast/hp/breast-screening-pdq)
+6. LeCun Y, Bengio Y, Hinton G. *Deep learning.* Nature. 2015;521:436–444. DOI 10.1038/nature14539. [Nature](https://www.nature.com/articles/nature14539)
+7. World Health Organization. *Ethics and governance of artificial intelligence for health.* 2021. ISBN 9789240029200. [WHO](https://www.who.int/publications/i/item/9789240029200)

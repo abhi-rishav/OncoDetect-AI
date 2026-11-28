@@ -1,0 +1,43 @@
+{
+  "name": "oncodetect-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "assets": "python3 scripts/generate_assets.py",
+    "narration": "python3 scripts/generate_narration.py",
+    "audio": "python3 scripts/prepare_audio.py",
+    "avatar": "node scripts/generate-avatar.mjs",
+    "captions": "python3 scripts/generate_subtitles.py",
+    "preview": "remotion studio src/index.ts",
+    "render:1080p": "node scripts/render.mjs",
+    "render:4k": "node scripts/render.mjs --4k",
+    "validate": "python3 scripts/validate_video.py",
+    "typecheck": "tsc --noEmit",
+    "build:video": "npm run assets && npm run narration && npm run audio && npm run captions && npm run typecheck && npm run render:1080p && npm run validate",
+    "models": "bash scripts/download_models.sh",
+    "review": "node scripts/render.mjs --stills"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.2.8",
+    "@fontsource-variable/manrope": "5.2.8",
+    "@huggingface/transformers": "3.8.1",
+    "@remotion/bundler": "4.0.443",
+    "@remotion/cli": "4.0.443",
+    "@remotion/renderer": "4.0.443",
+    "kokoro-js": "1.2.1",
+    "onnxruntime-node": "1.21.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.443",
+    "three": "0.178.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "@types/three": "0.178.0",
+    "typescript": "5.8.3"
+  }
+}

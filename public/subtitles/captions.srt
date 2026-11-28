@@ -1,0 +1,105 @@
+1
+00:00:00,680 --> 00:00:06,470
+What if artificial intelligence could help doctors spot signs
+of cancer before symptoms appear?
+
+2
+00:00:08,450 --> 00:00:11,400
+Finding cancer early can expand treatment options.
+
+3
+00:00:11,580 --> 00:00:18,200
+We’ll look at how artificial intelligence helps specialists
+recognize suspicious patterns in breast cancer screening.
+
+4
+00:00:20,370 --> 00:00:23,370
+Healthy cells divide in response to signals.
+
+5
+00:00:23,550 --> 00:00:27,290
+Some DNA changes disrupt the controls on cell growth.
+
+6
+00:00:27,470 --> 00:00:30,790
+Abnormal cells can then multiply and form a tumor.
+
+7
+00:00:30,970 --> 00:00:36,160
+Cancer cells can also invade nearby tissue or spread elsewhere
+in the body.
+
+8
+00:00:38,360 --> 00:00:41,650
+On a mammogram, dense tissue can hide a small mass.
+
+9
+00:00:41,830 --> 00:00:47,070
+Radiologists read many images, so subtle patterns can be hard
+to spot.
+
+10
+00:00:50,420 --> 00:00:55,070
+During training, a neural network learns from images with known
+findings.
+
+11
+00:00:55,250 --> 00:00:59,780
+For a new mammogram, software prepares the pixels in a
+consistent format.
+
+12
+00:00:59,960 --> 00:01:03,670
+Learned filters detect features like edges and textures.
+
+13
+00:01:03,850 --> 00:01:06,710
+The model can flag a suspicious region for review.
+
+14
+00:01:06,890 --> 00:01:10,170
+A radiologist decides whether more tests are needed.
+
+15
+00:01:13,350 --> 00:01:18,700
+Sweden’s MASAI trial randomly assigned more than one hundred
+thousand participants.
+
+16
+00:01:18,880 --> 00:01:22,530
+Conventional screening detected five cancers per thousand.
+
+17
+00:01:22,710 --> 00:01:25,710
+AI-supported screening detected six point four.
+
+18
+00:01:25,890 --> 00:01:31,420
+The study reported 29% higher detection and about 44% fewer
+readings.
+
+19
+00:01:31,600 --> 00:01:34,190
+The trial did not establish a mortality benefit.
+
+20
+00:01:36,360 --> 00:01:39,450
+AI can miss cancer or flag a harmless finding.
+
+21
+00:01:39,630 --> 00:01:44,190
+Training data that underrepresent some groups can lead to
+unequal performance.
+
+22
+00:01:44,370 --> 00:01:49,350
+Clinical validation, privacy protection and medical oversight
+remain essential.
+
+23
+00:01:50,200 --> 00:01:52,420
+AI can help specialists look closer.
+
+24
+00:01:52,600 --> 00:01:55,190
+Human expertise guides what happens next.
